@@ -1,5 +1,6 @@
 
 
+
 <div align="center">
 </div>
  <p align="center">
@@ -14,7 +15,13 @@
    I do not afk on this game, W2I Freely
    
    I enjoy talking tho I do not wish to involve myself w chronic ponytowners & any drama. Hide button is your friend~
-   <img src="https://file.garden/adcsEye89QhXpeJZ/ezgif-67408135b6e6c565.gif" width="200">
 </details>
 </p>
 </div>
+
+
+
+https://github.com/user-attachments/assets/32482e99-5478-4660-9e1c-4a3e09181ae5
+
+https://github.com/user-attachments/assets/273facb5-062c-48fd-be36-70d8854cd14d
+
