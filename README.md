@@ -3,11 +3,9 @@
 
 <div align="center">
 </div>
- <p align="center">
-<img src="https://file.garden/adcsEye89QhXpeJZ/ezgif-3ed2fe267fb42063.gif" width="350">
-</p>
+ <p align="center"></p>
   <div align="center">
-     <p align="center">   <a href="https://rentry.co/Nikit">info</a> , Be really mean to me <a href="https://crusader.atabook.org/">HERE</a>
+     <p align="center">   <a href="https://rentry.co/Nikit">Me</a> , Message <a href="https://crusader.atabook.org/">HERE</a>
  
  <div align="center">
  <details>
